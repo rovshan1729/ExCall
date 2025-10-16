@@ -335,108 +335,108 @@ function initClient() {
 
     if (!isMobileDevice) {
         refreshMainButtonsToolTipPlacement();
-        setTippy('mySettingsCloseBtn', 'Close', 'bottom');
+        setTippy('mySettingsCloseBtn', 'Закрыть', 'bottom');
         setTippy(
             'switchDominantSpeakerFocus',
-            'If Active, When a participant speaks, their video will be focused and enlarged',
+            'Если включено, при разговоре участника его видео будет увеличено',
             'right'
         );
         setTippy(
             'switchNoiseSuppression',
-            'If Active, the audio will be processed to reduce background noise, making the voice clearer',
+            'Если включено, звук будет обработан для уменьшения фонового шума',
             'right'
         );
         setTippy(
             'switchPushToTalk',
-            'If Active, When SpaceBar keydown the microphone will be resumed, on keyup will be paused, like a walkie-talkie',
+            'Если включено, при нажатии пробела микрофон включится, при отпускании - выключится',
             'right'
         );
-        setTippy('lobbyAcceptAllBtn', 'Accept', 'top');
-        setTippy('lobbyRejectAllBtn', 'Reject', 'top');
+        setTippy('lobbyAcceptAllBtn', 'Принять всех', 'top');
+        setTippy('lobbyRejectAllBtn', 'Отклонить всех', 'top');
         setTippy(
             'switchBroadcasting',
-            'Broadcasting is the dissemination of audio or video content to a large audience (one to many)',
+            'Трансляция - это распространение аудио или видео контента большой аудитории',
             'right'
         );
         setTippy(
             'switchLobby',
-            'Lobby mode lets you protect your meeting by only allowing people to enter after a formal approval by a moderator',
+            'Режим лобби позволяет защитить встречу, разрешая вход только после одобрения модератора',
             'right'
         );
-        setTippy('initVideoAudioRefreshButton', 'Refresh audio/video devices', 'top');
+        setTippy('initVideoAudioRefreshButton', 'Обновить аудио/видео устройства', 'top');
         setTippy(
             'screenOptimizationLabel',
-            'Detail: For high fidelity (screen sharing with text/graphics)<br />Motion: For high frame rate (video playback, game streaming',
+            'Детализация: Для высокой четкости (демонстрация текста/графики)<br />Движение: Для высокой частоты кадров (видео, игры)',
             'right',
             true
         );
-        setTippy('switchPitchBar', 'Toggle audio pitch bar', 'right');
-        setTippy('switchSounds', 'Toggle the sounds notifications', 'right');
-        setTippy('switchShare', "Show 'Share Room' popup on join", 'right');
-        setTippy('switchKeepButtonsVisible', 'Keep buttons always visible', 'right');
-        setTippy('roomId', 'Room name (click to copy)', 'right');
-        setTippy('sessionTime', 'Session time', 'right');
-        setTippy('recordingImage', 'Toggle recording', 'right');
+        setTippy('switchPitchBar', 'Переключить индикатор громкости', 'right');
+        setTippy('switchSounds', 'Переключить звуковые уведомления', 'right');
+        setTippy('switchShare', "Показать окно 'Поделиться комнатой' при входе", 'right');
+        setTippy('switchKeepButtonsVisible', 'Кнопки всегда видны', 'right');
+        setTippy('roomId', 'Название комнаты (нажмите для копирования)', 'right');
+        setTippy('sessionTime', 'Время сессии', 'right');
+        setTippy('recordingImage', 'Переключить запись', 'right');
         setTippy(
             'switchHostOnlyRecording',
-            'Only the host (presenter) has the capability to record the meeting',
+            'Только хост (ведущий) может записывать встречу',
             'right'
         );
-        setTippy('refreshVideoFiles', 'Refresh', 'left');
-        setTippy('switchServerRecording', 'The recording will be stored on the server rather than locally', 'right');
-        setTippy('whiteboardGhostButton', 'Toggle transparent background', 'bottom');
-        setTippy('whiteboardGridBtn', 'Toggle whiteboard grid', 'bottom');
-        setTippy('wbBackgroundColorEl', 'Background color', 'bottom');
-        setTippy('wbDrawingColorEl', 'Drawing color', 'bottom');
-        setTippy('whiteboardPencilBtn', 'Drawing mode', 'bottom');
-        setTippy('whiteboardObjectBtn', 'Object mode', 'bottom');
-        setTippy('whiteboardUndoBtn', 'Undo', 'bottom');
-        setTippy('whiteboardRedoBtn', 'Redo', 'bottom');
-        setTippy('whiteboardLockBtn', 'Toggle Lock whiteboard', 'right');
-        setTippy('whiteboardUnlockBtn', 'Toggle Lock whiteboard', 'right');
-        setTippy('whiteboardCloseBtn', 'Close', 'right');
-        setTippy('chatCleanTextButton', 'Clean', 'top');
-        setTippy('chatPasteButton', 'Paste', 'top');
-        setTippy('chatSendButton', 'Send', 'top');
-        setTippy('showChatOnMsg', 'Show chat on new message comes', 'bottom');
-        setTippy('speechIncomingMsg', 'Speech the incoming messages', 'bottom');
-        setTippy('chatSpeechStartButton', 'Start speech recognition', 'top');
-        setTippy('chatSpeechStopButton', 'Stop speech recognition', 'top');
-        setTippy('chatEmojiButton', 'Emoji', 'top');
-        setTippy('chatMarkdownButton', 'Markdown', 'top');
-        setTippy('chatCloseButton', 'Close', 'bottom');
-        setTippy('chatTogglePin', 'Toggle pin', 'bottom');
-        setTippy('chatHideParticipantsList', 'Hide', 'bottom');
-        setTippy('chatShowParticipantsList', 'Toggle participants list', 'bottom');
-        setTippy('chatMaxButton', 'Maximize', 'bottom');
-        setTippy('chatMinButton', 'Minimize', 'bottom');
-        setTippy('pollTogglePin', 'Toggle pin', 'bottom');
-        setTippy('pollMaxButton', 'Maximize', 'bottom');
-        setTippy('pollMinButton', 'Minimize', 'bottom');
-        setTippy('pollSaveButton', 'Save results', 'bottom');
-        setTippy('pollCloseBtn', 'Close', 'bottom');
-        setTippy('editorLockBtn', 'Toggle Lock editor', 'bottom');
-        setTippy('editorUnlockBtn', 'Toggle Lock editor', 'bottom');
-        setTippy('editorTogglePin', 'Toggle pin', 'bottom');
-        setTippy('editorUndoBtn', 'Undo', 'bottom');
-        setTippy('editorRedoBtn', 'Redo', 'bottom');
-        setTippy('editorCopyBtn', 'Copy', 'bottom');
-        setTippy('editorSaveBtn', 'Save', 'bottom');
-        setTippy('editorCloseBtn', 'Close', 'bottom');
-        setTippy('editorCleanBtn', 'Clean', 'bottom');
-        setTippy('pollAddOptionBtn', 'Add option', 'top');
-        setTippy('pollDelOptionBtn', 'Delete option', 'top');
-        setTippy('participantsSaveBtn', 'Save participants info', 'bottom');
-        setTippy('participantsRaiseHandBtn', 'Toggle raise hands', 'bottom');
-        setTippy('participantsUnreadMessagesBtn', 'Toggle unread messages', 'bottom');
-        setTippy('transcriptionCloseBtn', 'Close', 'bottom');
-        setTippy('transcriptionTogglePinBtn', 'Toggle pin', 'bottom');
-        setTippy('transcriptionMaxBtn', 'Maximize', 'bottom');
-        setTippy('transcriptionMinBtn', 'Minimize', 'bottom');
-        setTippy('transcriptionSpeechStatus', 'Status', 'bottom');
-        setTippy('transcriptShowOnMsg', 'Show transcript on new message comes', 'bottom');
-        setTippy('transcriptionSpeechStart', 'Start transcription', 'top');
-        setTippy('transcriptionSpeechStop', 'Stop transcription', 'top');
+        setTippy('refreshVideoFiles', 'Обновить', 'left');
+        setTippy('switchServerRecording', 'Запись будет сохранена на сервере, а не локально', 'right');
+        setTippy('whiteboardGhostButton', 'Прозрачный фон', 'bottom');
+        setTippy('whiteboardGridBtn', 'Сетка доски', 'bottom');
+        setTippy('wbBackgroundColorEl', 'Цвет фона', 'bottom');
+        setTippy('wbDrawingColorEl', 'Цвет рисования', 'bottom');
+        setTippy('whiteboardPencilBtn', 'Режим рисования', 'bottom');
+        setTippy('whiteboardObjectBtn', 'Режим объектов', 'bottom');
+        setTippy('whiteboardUndoBtn', 'Отменить', 'bottom');
+        setTippy('whiteboardRedoBtn', 'Повторить', 'bottom');
+        setTippy('whiteboardLockBtn', 'Заблокировать доску', 'right');
+        setTippy('whiteboardUnlockBtn', 'Разблокировать доску', 'right');
+        setTippy('whiteboardCloseBtn', 'Закрыть', 'right');
+        setTippy('chatCleanTextButton', 'Очистить', 'top');
+        setTippy('chatPasteButton', 'Вставить', 'top');
+        setTippy('chatSendButton', 'Отправить', 'top');
+        setTippy('showChatOnMsg', 'Показать чат при новом сообщении', 'bottom');
+        setTippy('speechIncomingMsg', 'Озвучивать входящие сообщения', 'bottom');
+        setTippy('chatSpeechStartButton', 'Начать распознавание речи', 'top');
+        setTippy('chatSpeechStopButton', 'Остановить распознавание речи', 'top');
+        setTippy('chatEmojiButton', 'Эмодзи', 'top');
+        setTippy('chatMarkdownButton', 'Разметка', 'top');
+        setTippy('chatCloseButton', 'Закрыть', 'bottom');
+        setTippy('chatTogglePin', 'Закрепить', 'bottom');
+        setTippy('chatHideParticipantsList', 'Скрыть', 'bottom');
+        setTippy('chatShowParticipantsList', 'Список участников', 'bottom');
+        setTippy('chatMaxButton', 'Развернуть', 'bottom');
+        setTippy('chatMinButton', 'Свернуть', 'bottom');
+        setTippy('pollTogglePin', 'Закрепить', 'bottom');
+        setTippy('pollMaxButton', 'Развернуть', 'bottom');
+        setTippy('pollMinButton', 'Свернуть', 'bottom');
+        setTippy('pollSaveButton', 'Сохранить результаты', 'bottom');
+        setTippy('pollCloseBtn', 'Закрыть', 'bottom');
+        setTippy('editorLockBtn', 'Заблокировать редактор', 'bottom');
+        setTippy('editorUnlockBtn', 'Разблокировать редактор', 'bottom');
+        setTippy('editorTogglePin', 'Закрепить', 'bottom');
+        setTippy('editorUndoBtn', 'Отменить', 'bottom');
+        setTippy('editorRedoBtn', 'Повторить', 'bottom');
+        setTippy('editorCopyBtn', 'Копировать', 'bottom');
+        setTippy('editorSaveBtn', 'Сохранить', 'bottom');
+        setTippy('editorCloseBtn', 'Закрыть', 'bottom');
+        setTippy('editorCleanBtn', 'Очистить', 'bottom');
+        setTippy('pollAddOptionBtn', 'Добавить вариант', 'top');
+        setTippy('pollDelOptionBtn', 'Удалить вариант', 'top');
+        setTippy('participantsSaveBtn', 'Сохранить информацию об участниках', 'bottom');
+        setTippy('participantsRaiseHandBtn', 'Поднятые руки', 'bottom');
+        setTippy('participantsUnreadMessagesBtn', 'Непрочитанные сообщения', 'bottom');
+        setTippy('transcriptionCloseBtn', 'Закрыть', 'bottom');
+        setTippy('transcriptionTogglePinBtn', 'Закрепить', 'bottom');
+        setTippy('transcriptionMaxBtn', 'Развернуть', 'bottom');
+        setTippy('transcriptionMinBtn', 'Свернуть', 'bottom');
+        setTippy('transcriptionSpeechStatus', 'Статус', 'bottom');
+        setTippy('transcriptShowOnMsg', 'Показать транскрипцию при новом сообщении', 'bottom');
+        setTippy('transcriptionSpeechStart', 'Начать транскрипцию', 'top');
+        setTippy('transcriptionSpeechStop', 'Остановить транскрипцию', 'top');
     }
     setupWhiteboard();
     initEnumerateDevices();
@@ -455,11 +455,11 @@ function refreshMainButtonsToolTipPlacement() {
         const bPlacement = position == 'vertical' ? 'top' : 'right';
 
         // Control buttons
-        setTippy('shareButton', 'Share room', placement);
+        setTippy('shareButton', 'Поделиться комнатой', placement);
         setTippy('hideMeButton', 'Toggle hide self view', placement);
         setTippy('startRecButton', 'Start recording', placement);
         setTippy('stopRecButton', 'Stop recording', placement);
-        setTippy('fullScreenButton', 'Toggle full screen', placement);
+        setTippy('fullScreenButton', 'Полноэкранный режим', placement);
         setTippy('emojiRoomButton', 'Toggle emoji reaction', placement);
         setTippy('pollButton', 'Toggle the poll', placement);
         setTippy('editorButton', 'Toggle the editor', placement);
@@ -471,19 +471,19 @@ function refreshMainButtonsToolTipPlacement() {
         setTippy('aboutButton', 'About this project', placement);
 
         // Bottom buttons
-        setTippy('toggleExtraButton', 'Toggle extra buttons', bPlacement);
-        setTippy('startAudioButton', 'Start the audio', bPlacement);
-        setTippy('stopAudioButton', 'Stop the audio', bPlacement);
-        setTippy('startVideoButton', 'Start the video', bPlacement);
-        setTippy('stopVideoButton', 'Stop the video', bPlacement);
-        setTippy('swapCameraButton', 'Swap the camera', bPlacement);
-        setTippy('startScreenButton', 'Start screen share', bPlacement);
-        setTippy('stopScreenButton', 'Stop screen share', bPlacement);
-        setTippy('raiseHandButton', 'Raise your hand', bPlacement);
-        setTippy('lowerHandButton', 'Lower your hand', bPlacement);
-        setTippy('chatButton', 'Toggle the chat', bPlacement);
-        setTippy('settingsButton', 'Toggle the settings', bPlacement);
-        setTippy('exitButton', 'Leave room', bPlacement);
+        setTippy('toggleExtraButton', 'Дополнительные кнопки', bPlacement);
+        setTippy('startAudioButton', 'Включить звук', bPlacement);
+        setTippy('stopAudioButton', 'Выключить звук', bPlacement);
+        setTippy('startVideoButton', 'Включить видео', bPlacement);
+        setTippy('stopVideoButton', 'Выключить видео', bPlacement);
+        setTippy('swapCameraButton', 'Сменить камеру', bPlacement);
+        setTippy('startScreenButton', 'Демонстрация экрана', bPlacement);
+        setTippy('stopScreenButton', 'Остановить демонстрацию', bPlacement);
+        setTippy('raiseHandButton', 'Поднять руку', bPlacement);
+        setTippy('lowerHandButton', 'Опустить руку', bPlacement);
+        setTippy('chatButton', 'Открыть чат', bPlacement);
+        setTippy('settingsButton', 'Открыть настройки', bPlacement);
+        setTippy('exitButton', 'Покинуть комнату', bPlacement);
     }
 }
 
@@ -1229,13 +1229,14 @@ async function whoAreYou() {
         allowOutsideClick: false,
         allowEscapeKey: false,
         background: swalBackground,
-        title: BRAND.app?.name,
+        title: 'ExCall',
         input: 'text',
-        inputPlaceholder: 'Enter your email or name',
+        inputPlaceholder: 'Введите имя',
         inputAttributes: { maxlength: 254, id: 'usernameInput' },
         inputValue: default_name,
         html: initUser, // Inject HTML
-        confirmButtonText: `Join meeting`,
+        confirmButtonText: `Войти в конференцию`,
+        confirmButtonColor: 'rgba(127, 174, 203, 1)',
         customClass: { popup: 'init-modal-size' },
         showClass: { popup: 'animate__animated animate__fadeInDown' },
         hideClass: { popup: 'animate__animated animate__fadeOutUp' },
@@ -1244,15 +1245,15 @@ async function whoAreYou() {
         },
         inputValidator: (name) => {
             if (isVideoAllowed && !isInitVideoLoaded) {
-                return 'Please wait for video to initialize...';
+                return 'Пожалуйста, подождите инициализацию видео...';
             }
-            if (!name) return 'Please enter your email or name';
+            if (!name) return 'Пожалуйста, введите имя';
             const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(name);
             if ((isEmail && name.length > 254) || (!isEmail && name.length > 32)) {
-                return isEmail ? 'Email must be max 254 char' : 'Name must be max 32 char';
+                return isEmail ? 'Email должен быть максимум 254 символа' : 'Имя должно быть максимум 32 символа';
             }
             name = filterXSS(name);
-            if (isHtml(name)) return 'Invalid name!';
+            if (isHtml(name)) return 'Недопустимое имя!';
             if (!getCookie(room_id + '_name')) {
                 window.localStorage.peer_name = name;
             }
@@ -1432,22 +1433,21 @@ async function shareRoom(useNavigator = false) {
         Swal.fire({
             background: swalBackground,
             position: 'center',
-            title: 'Share the room',
+            title: 'Поделиться комнатой',
             html: `
             <div id="qrRoomContainer">
                 <canvas id="qrRoom"></canvas>
             </div>
             <br/>
-            <p style="background:transparent; color:rgb(8, 189, 89);">Join from your mobile device</p>
-            <p style="background:transparent; color:white; font-family: Arial, Helvetica, sans-serif;">No need for apps, simply capture the QR code with your mobile camera Or Invite someone else to join by sending them the following URL</p>
+            <p style="background:transparent; color:rgb(8, 189, 89);">Присоединитесь с мобильного устройства</p>
+            <p style="background:transparent; color:white; font-family: Arial, Helvetica, sans-serif;">Не нужны приложения, просто наведите камеру телефона на QR-код или пригласите кого-то, отправив следующую ссылку</p>
             <p style="background:transparent; color:rgb(8, 189, 89);">${RoomURL}</p>`,
-            showDenyButton: true,
+            showDenyButton: false,
             showCancelButton: true,
             cancelButtonColor: 'red',
-            denyButtonColor: 'green',
-            confirmButtonText: `Copy URL`,
-            denyButtonText: `Email invite`,
-            cancelButtonText: `Close`,
+            confirmButtonColor: 'rgba(127, 174, 203, 1)',
+            confirmButtonText: `Копировать ссылку`,
+            cancelButtonText: `Закрыть`,
             showClass: { popup: 'animate__animated animate__fadeInDown' },
             hideClass: { popup: 'animate__animated animate__fadeOutUp' },
         }).then((result) => {
@@ -1497,7 +1497,7 @@ function copyRoomURL() {
     tmpInput.setSelectionRange(0, 99999); // For mobile devices
     navigator.clipboard.writeText(tmpInput.value);
     document.body.removeChild(tmpInput);
-    userLog('info', 'Meeting URL copied to clipboard 👍', 'top-end');
+    userLog('info', 'Ссылка скопирована в буфер обмена', 'top-end');
 }
 
 function copyToClipboard(txt, showTxt = true) {
@@ -1509,7 +1509,7 @@ function copyToClipboard(txt, showTxt = true) {
     navigator.clipboard.writeText(tmpInput.value);
     document.body.removeChild(tmpInput);
     showTxt
-        ? userLog('info', `${txt} copied to clipboard 👍`, 'top-end')
+        ? userLog('info', `${txt} скопировано в буфер обмена`, 'top-end')
         : userLog('info', `Copied to clipboard 👍`, 'top-end');
 }
 
@@ -2382,12 +2382,12 @@ function handleButtons() {
 
 function setButtonsInit() {
     if (!isMobileDevice) {
-        setTippy('initAudioButton', 'Toggle the audio', 'top');
-        setTippy('initVideoButton', 'Toggle the video', 'top');
-        setTippy('initAudioVideoButton', 'Toggle the audio & video', 'top');
-        setTippy('initStartScreenButton', 'Toggle screen sharing', 'top');
-        setTippy('initStopScreenButton', 'Toggle screen sharing', 'top');
-        setTippy('initVideoMirrorButton', 'Toggle video mirror', 'top');
+        setTippy('initAudioButton', 'Переключить звук', 'top');
+        setTippy('initVideoButton', 'Переключить видео', 'top');
+        setTippy('initAudioVideoButton', 'Переключить звук и видео', 'top');
+        setTippy('initStartScreenButton', 'Демонстрация экрана', 'top');
+        setTippy('initStopScreenButton', 'Остановить демонстрацию', 'top');
+        setTippy('initVideoMirrorButton', 'Отзеркалить видео', 'top');
         setTippy('initVirtualBackgroundButton', 'Set Virtual Background or Blur', 'top');
         setTippy('initUsernameEmojiButton', 'Toggle username emoji', 'top');
     }
@@ -3779,7 +3779,7 @@ function leaveFeedback(allowCancel) {
         allowEscapeKey: false,
         showDenyButton: true,
         showCancelButton: allowCancel,
-        confirmButtonColor: 'green',
+        confirmButtonColor: 'rgba(127, 174, 203, 1)',
         denyButtonColor: 'red',
         cancelButtonColor: 'gray',
         background: swalBackground,
@@ -3805,7 +3805,7 @@ function leaveFeedback(allowCancel) {
 function redirectOnLeave() {
     endRoomSession();
     rc.exitRoom();
-    redirect && redirect.enabled ? openURL(redirect.url) : openURL('/newroom');
+    redirect && redirect.enabled ? openURL(redirect.url) : openURL('/');
 }
 
 function userLog(icon, message, position, timer = 3000) {
@@ -5001,9 +5001,9 @@ function getParticipantsList(peers) {
 function setParticipantsTippy(peers) {
     //
     if (!isMobileDevice) {
-        setTippy('muteAllButton', 'Mute all participants', 'top');
-        setTippy('hideAllButton', 'Hide all participants', 'top');
-        setTippy('stopAllButton', 'Stop screen share to all participants', 'top');
+        setTippy('muteAllButton', 'Выключить звук всем участникам', 'top');
+        setTippy('hideAllButton', 'Скрыть всех участников', 'top');
+        setTippy('stopAllButton', 'Остановить демонстрацию экрана для всех', 'top');
         //
         for (let peer of Array.from(peers.keys())) {
             const peer_info = peers.get(peer).peer_info;
@@ -5013,9 +5013,9 @@ function setParticipantsTippy(peers) {
             const peerVideoBtn = rc.getId(peer_id + '___pVideo');
             const peerScreenBtn = rc.getId(peer_id + '___pScreen');
 
-            if (peerAudioBtn) setTippy(peerAudioBtn.id, 'Mute', 'top');
-            if (peerVideoBtn) setTippy(peerVideoBtn.id, 'Hide', 'top');
-            if (peerScreenBtn) setTippy(peerScreenBtn.id, 'Stop', 'top');
+            if (peerAudioBtn) setTippy(peerAudioBtn.id, 'Выключить', 'top');
+            if (peerVideoBtn) setTippy(peerVideoBtn.id, 'Скрыть', 'top');
+            if (peerScreenBtn) setTippy(peerScreenBtn.id, 'Остановить', 'top');
         }
     }
 }
@@ -5063,20 +5063,20 @@ function setTheme() {
     const theme = selectTheme.value;
     switch (theme) {
         case 'default':
-            swalBackground = 'linear-gradient(135deg, #000000, #434343)';
-            document.documentElement.style.setProperty('--body-bg', 'linear-gradient(135deg, #000000, #434343)');
-            document.documentElement.style.setProperty('--trx-bg', 'linear-gradient(135deg, #000000, #434343)');
-            document.documentElement.style.setProperty('--msger-bg', 'linear-gradient(135deg, #000000, #434343)');
-            document.documentElement.style.setProperty('--left-msg-bg', '#1a1a1a');
-            document.documentElement.style.setProperty('--right-msg-bg', '#2e2e2e');
-            document.documentElement.style.setProperty('--select-bg', '#333333');
-            document.documentElement.style.setProperty('--tab-btn-active', '#434343');
-            document.documentElement.style.setProperty('--settings-bg', 'linear-gradient(135deg, #000000, #434343)');
-            document.documentElement.style.setProperty('--wb-bg', 'linear-gradient(135deg, #000000, #434343)');
-            document.documentElement.style.setProperty('--btns-bg-color', 'rgba(0, 0, 0, 0.7)');
+            swalBackground = 'linear-gradient(135deg, #000000, #1a1a1a)';
+            document.documentElement.style.setProperty('--body-bg', 'linear-gradient(135deg, #000000, #1a1a1a)');
+            document.documentElement.style.setProperty('--trx-bg', 'linear-gradient(135deg, #000000, #1a1a1a)');
+            document.documentElement.style.setProperty('--msger-bg', 'linear-gradient(135deg, #000000, #1a1a1a)');
+            document.documentElement.style.setProperty('--left-msg-bg', '#0d0d0d');
+            document.documentElement.style.setProperty('--right-msg-bg', '#1a1a1a');
+            document.documentElement.style.setProperty('--select-bg', '#1a1a1a');
+            document.documentElement.style.setProperty('--tab-btn-active', '#1a1a1a');
+            document.documentElement.style.setProperty('--settings-bg', 'linear-gradient(135deg, #000000, #1a1a1a)');
+            document.documentElement.style.setProperty('--wb-bg', 'linear-gradient(135deg, #000000, #1a1a1a)');
+            document.documentElement.style.setProperty('--btns-bg-color', 'rgba(0, 0, 0, 0.85)');
             document.documentElement.style.setProperty('--dd-color', '#FFFFFF');
-            document.body.style.background = 'linear-gradient(135deg, #000000, #434343)';
-            selectTheme.selectedIndex = 0;
+            document.body.style.background = 'linear-gradient(135deg, #000000, #1a1a1a)';
+            selectTheme.selectedIndex = 1;
             break;
         case 'dark':
             swalBackground = 'linear-gradient(135deg, #000000, #1a1a1a)';
@@ -5664,7 +5664,7 @@ window.addEventListener('popstate', (event) => {
         showCancelButton: true,
         confirmButtonText: 'Yes',
         cancelButtonText: 'No',
-        confirmButtonColor: '#3085d6',
+        confirmButtonColor: 'rgba(127, 174, 203, 1)',
         cancelButtonColor: '#d33',
         showClass: { popup: 'animate__animated animate__fadeInDown' },
         hideClass: { popup: 'animate__animated animate__fadeOutUp' },
@@ -5733,7 +5733,7 @@ function showAbout() {
                             </a>
                             <br /><br />
                             <hr />
-                            <span>&copy; 2025 MiroTalk SFU, all rights reserved</span>
+                            <span>&copy; 2025 ExCall, все права защищены</span>
                             <hr />
                         `
                 }

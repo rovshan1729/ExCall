@@ -1386,8 +1386,8 @@ class RoomClient {
             showConfirmButton: false,
             position: 'top',
             icon: 'warning',
-            title: 'Lost connection',
-            text: `${reason}, trying to reconnect...`,
+            title: 'Потеряно соединение',
+            text: `${reason}, попытка переподключения...`,
             showClass: { popup: 'animate__animated animate__fadeInDown' },
             hideClass: { popup: 'animate__animated animate__fadeOutUp' },
         });
@@ -1403,11 +1403,11 @@ class RoomClient {
             background: swalBackground,
             position: 'top',
             icon: 'warning',
-            title: 'Unable to reconnect',
-            text: 'Please check your internet connection!',
+            title: 'Не удалось переподключиться',
+            text: 'Пожалуйста, проверьте подключение к интернету!',
             icon: 'error',
-            confirmButtonText: 'Join Room',
-            confirmButtonColor: '#18392B',
+            confirmButtonText: 'Войти в комнату',
+            confirmButtonColor: 'rgba(127, 174, 203, 1)',
             showClass: { popup: 'animate__animated animate__fadeInDown' },
             hideClass: { popup: 'animate__animated animate__fadeOutUp' },
         }).then((result) => {
@@ -1470,8 +1470,8 @@ class RoomClient {
     updateReconnectAlert(delay) {
         if (this.reconnectAlert) {
             this.reconnectAlert.update({
-                title: 'Reconnecting',
-                text: `Reconnection attempt in ${delay / 1000} seconds...`,
+                title: 'Переподключение',
+                text: `Попытка переподключения через ${delay / 1000} секунд...`,
             });
         }
     }
@@ -1631,7 +1631,7 @@ class RoomClient {
             title: 'Room broadcasting Enabled',
             text: 'Would you like to continue the room broadcast?',
             showDenyButton: true,
-            confirmButtonColor: '#18392B',
+            confirmButtonColor: 'rgba(127, 174, 203, 1)',
             confirmButtonText: `Yes`,
             denyButtonText: `No`,
             showClass: { popup: 'animate__animated animate__fadeInDown' },
@@ -10600,7 +10600,8 @@ class RoomClient {
                 `,
             showDenyButton: false,
             showCancelButton: false,
-            confirmButtonText: `Copy URL`,
+            confirmButtonText: `Копировать ссылку`,
+            confirmButtonColor: 'rgba(127, 174, 203, 1)',
             showClass: { popup: 'animate__animated animate__fadeInDown' },
             hideClass: { popup: 'animate__animated animate__fadeOutUp' },
         }).then((result) => {
